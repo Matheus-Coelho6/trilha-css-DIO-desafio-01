@@ -83,5 +83,5 @@ Com este desafio, pude colocar em prática conceitos importantes de HTML e CSS, 
 
 Projeto desenvolvido como parte da **Trilha de CSS da [DIO](https://www.dio.me/)**.
 
-**Desafio 01 — Construindo uma Landing Page com HTML e CSS.**
+
 
