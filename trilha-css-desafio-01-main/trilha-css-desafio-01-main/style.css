@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --azul: #42c8f5;
+    --azul-escuro: #087eae;
+    --fundo: #080d18;
+    --fundo-card: #111c2c;
+    --texto: #f1f5f9;
+    --texto-secundario: #aab7c7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+h2 {
+    color: var(--azul);
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   BANNER PRINCIPAL
+================================= */
+
+.banner {
+    background:
+        radial-gradient(
+            circle at top,
+            #12344c 0%,
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #080d18,
+            #101e30
+        );
+
+    border-bottom: 1px solid rgba(66, 200, 245, 0.4);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.banner-content {
+    max-width: 850px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    width: 190px;
+    height: 190px;
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(66, 200, 245, 0.4);
+    border-radius: 50%;
+
+    background: rgba(66, 200, 245, 0.06);
+
+    box-shadow: 0 0 35px rgba(66, 200, 245, 0.12);
+}
+
+.logo img {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}
+
+.banner h1 {
+    color: var(--azul);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    text-shadow: 0 0 20px rgba(66, 200, 245, 0.2);
+}
+
+.banner p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: var(--texto-secundario);
+    font-size: 1rem;
+}
+
+/* Botão de inscrição */
+
+.banner button {
+    padding: 15px 35px;
+
+    background: linear-gradient(
+        90deg,
+        var(--azul-escuro),
+        var(--azul)
+    );
+
+    border: none;
+    border-radius: 8px;
+
+    color: #06111c;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.banner button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(66, 200, 245, 0.35);
+    filter: brightness(1.15);
+}
+
+.banner button:active {
+    transform: scale(0.97);
+}
+
+
+/* =================================
+   CONTEÚDO DO CURSO
+================================= */
+
+#course-content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 90px 25px;
+    text-align: center;
+}
+
+#course-content h2 {
+    margin-bottom: 20px;
+}
+
+#course-content > p {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    color: var(--texto-secundario);
+}
+
+/* Lista de módulos */
+
+.modules-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.module {
+    width: 100%;
+    max-width: 650px;
+
+    padding: 20px 25px;
+
+    background: linear-gradient(
+        110deg,
+        #111c2c,
+        #16283c
+    );
+
+    border: 1px solid rgba(66, 200, 245, 0.25);
+    border-radius: 12px;
+
+    text-align: left;
+    font-size: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    transition: all 0.3s ease;
+}
+
+.module span {
+    color: var(--azul);
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+.module:hover {
+    transform: translateX(10px);
+    border-color: var(--azul);
+    box-shadow: 0 0 18px rgba(66, 200, 245, 0.15);
+    background: #192e43;
+}
+
+
+/* =================================
+   TRANSFORME O MUNDO
+================================= */
+
+#transform-world {
+    min-height: 350px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 25px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #102d43,
+            #080d18 75%
+        );
+
+    border-top: 1px solid rgba(66, 200, 245, 0.35);
+    border-bottom: 1px solid rgba(66, 200, 245, 0.35);
+
+    text-align: center;
+}
+
+#transform-world p {
+    max-width: 800px;
+
+    color: var(--azul);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 2px;
+
+    text-shadow: 0 0 25px rgba(66, 200, 245, 0.2);
+}
+
+
+/* =================================
+   DESAFIOS PROFISSIONAIS
+================================= */
+
+#professional-challenges {
+    max-width: 1100px;
+    margin: auto;
+    padding: 90px 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 55px;
+
+    text-align: left;
+}
+
+/* Imagem à esquerda */
+
+#professional-challenges img {
+    display: block;
+
+    width: 50%;
+    max-width: 550px;
+    margin: 0;
+
+    border-radius: 14px;
+
+    transition: transform 0.3s ease;
+}
+
+#professional-challenges img:hover {
+    transform: scale(1.02);
+}
+
+/* Texto à direita */
+
+.challenges-text {
+    flex: 1;
+}
+
+#professional-challenges h2 {
+    max-width: 500px;
+    margin: 0 0 25px;
+}
+
+#professional-challenges p {
+    color: var(--texto-secundario);
+    line-height: 1.8;
+}
+
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+    padding: 40px 20px;
+
+    background: #050911;
+    border-top: 1px solid rgba(66, 200, 245, 0.35);
+
+    text-align: center;
+}
+
+.dio-logo {
+    display: block;
+    width: 150px;
+    margin: 0 auto 15px;
+}
+
+footer p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+footer a {
+    color: var(--azul);
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+    .banner {
+        padding: 45px 20px;
+    }
+
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .banner p {
+        font-size: 14px;
+    }
+
+    #course-content {
+        padding: 65px 20px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .module {
+        padding: 18px;
+        font-size: 14px;
+    }
+
+    #transform-world {
+        min-height: 260px;
+        padding: 45px 20px;
+    }
+
+    /* Imagem acima do texto em telas menores */
+
+    #professional-challenges {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 65px 20px;
+    }
+
+    #professional-challenges img {
+        width: 100%;
+        max-width: 550px;
+    }
+
+    #professional-challenges h2 {
+        margin: 0 auto 25px;
+    }
+
+    footer {
+        padding: 35px 20px;
+    }
+}
+
+
+/* =================================
+   ACESSIBILIDADE
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
